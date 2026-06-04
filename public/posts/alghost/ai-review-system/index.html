@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="ko-kr"><head><meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title itemprop="name">Codex를 활용한 사내 AI 코드 리뷰 시스템 | LAH (기술)블로그</title>
+<meta property="og:title" content="Codex를 활용한 사내 AI 코드 리뷰 시스템 | LAH (기술)블로그" />
+<meta name="twitter:title" content="Codex를 활용한 사내 AI 코드 리뷰 시스템 | LAH (기술)블로그" />
+<meta itemprop="name" content="Codex를 활용한 사내 AI 코드 리뷰 시스템 | LAH (기술)블로그" />
+<meta name="application-name" content="Codex를 활용한 사내 AI 코드 리뷰 시스템 | LAH (기술)블로그" />
+<meta property="og:site_name" content="LAH (기술)블로그" />
+
+<meta name="description" content="SaaS GitLab, 웹훅, Codex CLI, lah-review 스킬로 구성한 사내 코드 리뷰 파이프라인을 소개한다.">
+<meta itemprop="description" content="SaaS GitLab, 웹훅, Codex CLI, lah-review 스킬로 구성한 사내 코드 리뷰 파이프라인을 소개한다." />
+<meta property="og:description" content="SaaS GitLab, 웹훅, Codex CLI, lah-review 스킬로 구성한 사내 코드 리뷰 파이프라인을 소개한다." />
+<meta name="twitter:description" content="SaaS GitLab, 웹훅, Codex CLI, lah-review 스킬로 구성한 사내 코드 리뷰 파이프라인을 소개한다." />
+
+<meta property="og:locale" content="ko-kr" />
+<meta name="language" content="ko-kr" />
+
+  <link rel="alternate" hreflang="ko-kr" href="https://lahion.github.io/posts/alghost/ai-review-system/" title="한국어" />
+
+
+
+
+
+    
+    
+    
+
+    <meta property="og:type" content="article" />
+    <meta property="og:article:published_time" content=2026-06-04T00:00:00Z />
+    <meta property="article:published_time" content=2026-06-04T00:00:00Z />
+    <meta property="og:url" content="https://lahion.github.io/posts/alghost/ai-review-system/" />
+
+    
+    <meta property="og:article:author" content="LAH" />
+    <meta property="article:author" content="LAH" />
+    <meta name="author" content="LAH" />
+    
+    
+
+    
+
+    <script defer type="application/ld+json">
+    {
+        "@context": "http://schema.org",
+        "@type": "Article",
+        "headline": "Codex를 활용한 사내 AI 코드 리뷰 시스템",
+        "author": {
+            "@type": "Person",
+            "name": "태더"
+        },
+        "datePublished": "2026-06-04",
+        "description": "SaaS GitLab, 웹훅, Codex CLI, lah-review 스킬로 구성한 사내 코드 리뷰 파이프라인을 소개한다.",
+        "wordCount":  747 ,
+        "mainEntityOfPage": "True",
+        "dateModified": "2026-06-04",
+        "image": {
+        "@type": "imageObject",
+        "url": ""
+        },
+        "publisher": {
+        "@type": "Organization",
+        "name": "LAH (기술)블로그"
+        }
+    }
+    </script>
+
+
+<meta name="generator" content="Hugo 0.143.1">
+
+    
+    <meta property="og:url" content="https://lahion.github.io/posts/alghost/ai-review-system/">
+  <meta property="og:site_name" content="LAH (기술)블로그">
+  <meta property="og:title" content="Codex를 활용한 사내 AI 코드 리뷰 시스템">
+  <meta property="og:description" content="SaaS GitLab, 웹훅, Codex CLI, lah-review 스킬로 구성한 사내 코드 리뷰 파이프라인을 소개한다.">
+  <meta property="og:locale" content="ko_kr">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2026-06-04T00:00:00+00:00">
+    <meta property="article:modified_time" content="2026-06-04T00:00:00+00:00">
+
+
+    
+    
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Codex를 활용한 사내 AI 코드 리뷰 시스템">
+  <meta name="twitter:description" content="SaaS GitLab, 웹훅, Codex CLI, lah-review 스킬로 구성한 사내 코드 리뷰 파이프라인을 소개한다.">
+
+
+    
+
+    <link rel="canonical" href="https://lahion.github.io/posts/alghost/ai-review-system/">
+    <link href="/style.min.9126f8107ddad3af36fcb870b03d1f9495cc70f02f3d14225f9d944dbcaed3f5.css" rel="stylesheet">
+    <link href="/code-highlight.min.706d31975fec544a864cb7f0d847a73ea55ca1df91bf495fd12a177138d807cf.css" rel="stylesheet">
+
+    
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16x16.png">
+    <link rel="shortcut icon" href="/favicon.ico">
+
+
+
+
+<link rel="manifest" href="https://lahion.github.io/site.webmanifest">
+
+<meta name="msapplication-config" content="/browserconfig.xml">
+<meta name="msapplication-TileColor" content="#2d89ef">
+<meta name="theme-color" content="#434648">
+
+    
+    
+    
+</head>
+<body data-theme = "dark" class="notransition">
+
+<script src="/js/theme.min.8961c317c5b88b953fe27525839672c9343f1058ab044696ca225656c8ba2ab0.js" integrity="sha256-iWHDF8W4i5U/4nUlg5ZyyTQ/EFirBEaWyiJWVsi6KrA="></script>
+
+<div class="navbar" role="navigation">
+    <nav class="menu" aria-label="Main Navigation">
+        <a href="https://lahion.github.io/" class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" 
+viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" 
+stroke-linejoin="round" class="feather feather-home">
+<title>Home</title>
+<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+<polyline points="9 22 9 12 15 12 15 22"></polyline>
+</svg>
+        </a>
+        <input type="checkbox" id="menu-trigger" class="menu-trigger" />
+        <label for="menu-trigger">
+            <span class="menu-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" stroke="currentColor" fill="none" viewBox="0 0 14 14"><title>Menu</title><path stroke-linecap="round" stroke-linejoin="round" d="M10.595 7L3.40726 7"></path><path stroke-linecap="round" stroke-linejoin="round" d="M10.5096 3.51488L3.49301 3.51488"></path><path stroke-linecap="round" stroke-linejoin="round" d="M10.5096 10.4851H3.49301"></path><path stroke-linecap="round" stroke-linejoin="round" d="M0.5 12.5V1.5C0.5 0.947715 0.947715 0.5 1.5 0.5H12.5C13.0523 0.5 13.5 0.947715 13.5 1.5V12.5C13.5 13.0523 13.0523 13.5 12.5 13.5H1.5C0.947715 13.5 0.5 13.0523 0.5 12.5Z"></path></svg>
+            </span>
+        </label>
+
+        <div class="trigger">
+            <ul class="trigger-container">
+                
+                
+                <li>
+                    <a class="menu-link " href="/">
+                        Home
+                    </a>
+                    
+                </li>
+                
+                <li>
+                    <a class="menu-link active" href="/posts/">
+                        Posts
+                    </a>
+                    
+                </li>
+                
+                <li>
+                    <a class="menu-link " href="/pages/about/">
+                        About
+                    </a>
+                    
+                </li>
+                
+                <li class="menu-separator">
+                    <span>|</span>
+                </li>
+                
+                
+            </ul>
+            <a id="mode" href="#">
+                <svg xmlns="http://www.w3.org/2000/svg" class="mode-sunny" width="21" height="21" viewBox="0 0 14 14" stroke-width="1">
+<title>LIGHT</title><g><circle cx="7" cy="7" r="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"></circle><line x1="7" y1="0.5" x2="7" y2="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"></line><line x1="2.4" y1="2.4" x2="3.82" y2="3.82" fill="none" stroke-linecap="round" stroke-linejoin="round"></line><line x1="0.5" y1="7" x2="2.5" y2="7" fill="none" stroke-linecap="round" stroke-linejoin="round"></line><line x1="2.4" y1="11.6" x2="3.82" y2="10.18" fill="none" stroke-linecap="round" stroke-linejoin="round"></line><line x1="7" y1="13.5" x2="7" y2="11.5" fill="none" stroke-linecap="round" stroke-linejoin="round"></line><line x1="11.6" y1="11.6" x2="10.18" y2="10.18" fill="none" stroke-linecap="round" stroke-linejoin="round"></line><line x1="13.5" y1="7" x2="11.5" y2="7" fill="none" stroke-linecap="round" stroke-linejoin="round"></line><line x1="11.6" y1="2.4" x2="10.18" y2="3.82" fill="none" stroke-linecap="round" stroke-linejoin="round"></line></g></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" class="mode-moon" width="21" height="21" viewBox="0 0 14 14" stroke-width="1">
+<title>DARK</title><g><circle cx="7" cy="7" r="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"></circle><line x1="7" y1="0.5" x2="7" y2="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"></line><line x1="2.4" y1="2.4" x2="3.82" y2="3.82" fill="none" stroke-linecap="round" stroke-linejoin="round"></line><line x1="0.5" y1="7" x2="2.5" y2="7" fill="none" stroke-linecap="round" stroke-linejoin="round"></line><line x1="2.4" y1="11.6" x2="3.82" y2="10.18" fill="none" stroke-linecap="round" stroke-linejoin="round"></line><line x1="7" y1="13.5" x2="7" y2="11.5" fill="none" stroke-linecap="round" stroke-linejoin="round"></line><line x1="11.6" y1="11.6" x2="10.18" y2="10.18" fill="none" stroke-linecap="round" stroke-linejoin="round"></line><line x1="13.5" y1="7" x2="11.5" y2="7" fill="none" stroke-linecap="round" stroke-linejoin="round"></line><line x1="11.6" y1="2.4" x2="10.18" y2="3.82" fill="none" stroke-linecap="round" stroke-linejoin="round"></line></g></svg>
+            </a>
+        </div>
+    </nav>
+</div>
+
+<div class="wrapper post">
+    <main class="page-content" aria-label="Content">
+        <article>
+            <header class="header">
+                <h1 class="header-title">Codex를 활용한 사내 AI 코드 리뷰 시스템</h1>
+                
+                <div class="post-meta">
+                    
+                    
+                    <time datetime="2026-06-04T00:00:00&#43;00:00" itemprop="datePublished"> 2026-06-04
+                    </time>
+                    
+                    
+                    <author>태더</author>
+                    
+                </div>
+            </header>
+            
+            <div class="page-content">
+                <h2 id="개요">개요</h2>
+<p>몇 달 전 <a href="https://news.hada.io">GeekNews</a>에 <a href="https://news.hada.io/topic?id=25570">Claude Code 창시자 Boris Cherny가 Claude Code를 사용하는 방법</a>이라는 글이 올라왔습니다. Threads나 X를 통해 많이 공유된 글이었고, 지금은 꽤 널리 알려진 내용이지만, 그중 <strong>코드 리뷰</strong>에 대한 부분에서 힌트를 얻어 사내에 비슷한 흐름을 직접 만들었습니다.</p>
+<p>LAH 개발팀은 <strong>GitLab</strong>을 SaaS로 사용중이라, MR에 봇을 태그하여 리뷰를 요청할 수 있게 구성했습니다.
+팀 규모가 크지 않고, 아직 AI 리뷰가 충분히 검증되지 않았기 때문에 AI 리뷰와 승인을 <strong>필수 룰</strong>로 두지는 않았고, 팀원의 피어 리뷰를 보조하는 도구로 사용중입니다. 다만 추후 파이프라인 확장이나 자동화를 고려하여, 치명적인 결함이 없으면 봇이 MR을 승인하는 구조까지 갖춰 두었습니다.</p>
+<table>
+  <thead>
+      <tr>
+          <th>구성 요소</th>
+          <th>역할</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>GitLab (SaaS)</td>
+          <td>MR, 댓글, 웹훅 이벤트</td>
+      </tr>
+      <tr>
+          <td>사내 웹훅 수신 서버</td>
+          <td>이벤트 수신, 댓글 파싱, Codex 호출, GitLab API 연동</td>
+      </tr>
+      <tr>
+          <td>Codex CLI</td>
+          <td><code>lah-review</code> 스킬과 함께 diff 리뷰</td>
+      </tr>
+      <tr>
+          <td>리뷰 대시보드</td>
+          <td>히스토리·로그 조회</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="전체-데이터-플로우">전체 데이터 플로우</h2>
+<p>이벤트는 GitLab → 사내 서버 → Codex → 다시 GitLab 순으로 흐른다. MR에 달린 댓글은 리뷰 요청 시 <strong>프롬프트의 일부</strong>로 함께 넘긴다.</p>
+<p><img src="/posts/alghost/ai-review-system/data-flow.png" alt="AI 코드 리뷰 플로우"></p>
+<p>요약하면 다음과 같다.</p>
+<ol>
+<li>개발자가 MR에 <strong>회사 봇을 멘션</strong>하고 <code>리뷰</code>라는 키워드를 포함해 요청한다.</li>
+<li>GitLab이 <strong>웹훅</strong>으로 사내 서버에 이벤트를 보낸다.</li>
+<li>웹서버가 댓글을 파싱하고, 조건에 맞으면 <strong>Codex CLI</strong>를 실행한다.</li>
+<li>Codex는 미리 정의한 <strong><code>lah-review</code> 스킬</strong>과 프로젝트 컨텍스트를 바탕으로 diff를 검토하고 <strong>JSON 형태</strong>로 결과를 돌려준다.</li>
+<li>웹서버가 결과를 GitLab 댓글을 달고, 조건에 따라 MR을 승인한다.</li>
+<li>실행 이력은 <strong>대시보드</strong>에서 확인할 수 있다.</li>
+</ol>
+<hr>
+<h2 id="gitlab에서의-사용법">GitLab에서의 사용법</h2>
+<p>리뷰는 MR 댓글 한 줄로 시작한다. 봇 계정을 태그하고, 자연어로 무엇을 봐 주면 좋을지 적어 두면 그 내용이 그대로 프롬프트에 실린다.</p>
+<p><img src="/posts/alghost/ai-review-system/mr-review-comment.png" alt="봇에게 리뷰 요청"></p>
+<p>예를 들어 아래와 같이 요청할 수 있다.</p>
+<ul>
+<li><code>@company-bot 리뷰</code> — 기본 리뷰</li>
+<li><code>@company-bot 리뷰. 인증 관련 변경만 집중해서 봐줘</code> — 범위를 좁힌 리뷰</li>
+</ul>
+<p>웹서버는 댓글 본문에 <strong><code>리뷰</code> 단어가 포함된 경우에만</strong> Codex 호출을 트리거한다. 그 외 댓글은 일반 대화·알림으로만 처리해, 불필요한 CLI 실행과 비용을 줄인다.</p>
+<hr>
+<h2 id="웹훅-수신-서버가-하는-일">웹훅 수신 서버가 하는 일</h2>
+<p>GitLab 웹훅은 <strong>사내 서버</strong>로만 전달한다. 사내 서버에서 MR의 diff, 코드 Context, 댓글 텍스트를 묶어 CLI에 넘긴다.</p>
+<ul>
+<li><strong>웹훅 검증</strong> — 시그니처·토큰으로 GitLab 출처 확인</li>
+<li><strong>이벤트 필터링</strong> — note(댓글) 이벤트 처리</li>
+<li><strong>프롬프트 조립</strong> — diff , <strong>사용자 댓글</strong>, 프로젝트 fetch 및 worktree</li>
+<li><strong>Codex CLI 실행</strong> — 스킬 경로·작업 디렉터리·타임아웃 관리</li>
+<li><strong>결과 파싱</strong> — JSON 리뷰 결과 → GitLab API로 코멘트·스레드·승인</li>
+<li><strong>자동 승인</strong> — <code>critical</code>/<code>high</code> 수준의 이슈가 없으면 승인</li>
+</ul>
+<p>치명적인 버그나 보안 이슈가 없다고 판단되면 승인까지 이어지지만, <strong>사람이 먼저 보고 머지하는 흐름</strong>도 그대로 유지한다. 자동 승인은 “막히지 않게 해 주는 옵션”에 가깝고, 팀 전원이 AI 승인에 의존하도록 강제하지는 않는다.</p>
+<hr>
+<h2 id="codex-cli와-lah-review-스킬">Codex CLI와 <code>lah-review</code> 스킬</h2>
+<p>리뷰 품질의 핵심은 <strong>범용 챗봇 프롬프트</strong>가 아니라, 저장소에 맞춘 <strong>스킬(skill)</strong> 이다. Codex를 CLI로 호출할 때 <code>lah-review</code>를 함께 로드한다.
+<code>lah-review</code> 스킬은 다음을 규정한다.</p>
+<ul>
+<li><code>docs/ai-review/</code> 아래 프로젝트 컨텍스트를 먼저 읽을 것</li>
+<li>MR diff와 변경 파일 주변 코드를 충분히 볼 것</li>
+<li>리스크 높은 순서(빌드·런타임 → 아키텍처 → 인증·캐시 → 폼·UI)로 검토할 것</li>
+<li><strong>GitLab에 직접 댓글 달지 말고 JSON만 반환</strong>할 것 — 게시는 웹서버가 담당</li>
+</ul>
+<p>출력 스키마 일부는 아래와 같다. 파이프라인이 이 JSON을 파싱해 심각도별로 댓글을 나누거나, 이슈가 없으면 승인 분기로 넘긴다.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nt">&#34;summary&#34;</span><span class="p">:</span> <span class="s2">&#34;Short review summary.&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">  <span class="nt">&#34;issues&#34;</span><span class="p">:</span> <span class="p">[</span>
+</span></span><span class="line"><span class="cl">    <span class="p">{</span>
+</span></span><span class="line"><span class="cl">      <span class="nt">&#34;severity&#34;</span><span class="p">:</span> <span class="s2">&#34;high&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">      <span class="nt">&#34;category&#34;</span><span class="p">:</span> <span class="s2">&#34;bug&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">      <span class="nt">&#34;file&#34;</span><span class="p">:</span> <span class="s2">&#34;src/user/service.ts&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">      <span class="nt">&#34;line&#34;</span><span class="p">:</span> <span class="mi">128</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">      <span class="nt">&#34;title&#34;</span><span class="p">:</span> <span class="s2">&#34;Missing null check&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">      <span class="nt">&#34;comment&#34;</span><span class="p">:</span> <span class="s2">&#34;user can be null before accessing profile&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">      <span class="nt">&#34;suggestion&#34;</span><span class="p">:</span> <span class="s2">&#34;Add guard clause before dereferencing user.profile&#34;</span>
+</span></span><span class="line"><span class="cl">    <span class="p">}</span>
+</span></span><span class="line"><span class="cl">  <span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><hr>
+<h2 id="리뷰-히스토리-대시보드">리뷰 히스토리 대시보드</h2>
+<p>CLI는 일회성 실행에 가깝기 때문에, 운영할 때는 <strong>누가·어떤 MR·몇 분 걸렸는지·성공/실패</strong>를 남기는 쪽이 중요하다. 사내 대시보드에서 요청별 로그와 Codex 출력 요약을 볼 수 있게 해 두었다.</p>
+<p><img src="/posts/alghost/ai-review-system/review-dashboard1.png" alt="AI 리뷰 히스토리 대시보드"></p>
+<p><img src="/posts/alghost/ai-review-system/review-dashboard2.png" alt="AI 리뷰 로그"></p>
+<hr>
+<h2 id="mcp에이전트-프레임워크를-쓰지-않은-이유">MCP·에이전트 프레임워크를 쓰지 않은 이유</h2>
+<p>요즘은 OpenClaw, Hermes 등 <strong>MCP와 스킬셋이 붙은 에이전트 도구</strong>도 많다. 익숙한 환경이라면 GitLab MCP만으로 MR 조회·댓글·파이프라인까지 한 번에 묶을 수도 있다.</p>
+<p>개인적으로 이러한 스택은 <strong>프레임워크</strong>처럼 느껴졌다. 빠르게 시작할 수 있지만, 장기적으로는 걱정됐다.</p>
+<ul>
+<li>웹훅 → 사내 정책 → Codex → 승인 조건 같은 <strong>우리만의 분기</strong>를 넣기 어렵다</li>
+<li>버전·플러그인·MCP 서버 구성에 <strong>종속</strong>된다</li>
+<li>“MR 댓글 한 줄이 프롬프트가 된다” 같은 <strong>얇은 인터페이스</strong>를 그대로 유지하기 어렵다</li>
+</ul>
+<p>그래서 <strong>대부분은 직접 개발</strong>하고, AI가 필요한 <strong>리뷰 영역만 Codex CLI</strong>로 호출하는 형태를 택했다. GitLab 연동·키워드 트리거·JSON 파싱·승인·대시보드는 전부 직접 개발했다. 물론 AI와 함께 개발했지만.</p>
+<p>우리는 인원이 적고 규칙이 자주 바뀌지 않고 많지도 않아서, 현재 구조의 운영 부담이 더 적다고 생각했다.</p>
+<hr>
+<h2 id="운영-관점에서의-선택">운영 관점에서의 선택</h2>
+<p>정리하면 설계 원칙은 다음과 같다.</p>
+<ol>
+<li><strong>진입점은 GitLab 댓글</strong> — 개발자가 이미 쓰는 UI에서 <code>@봇 리뷰</code>만 하면 된다.</li>
+<li><strong>트리거는 명시적</strong> — <code>리뷰</code> 키워드로 의도 없는 호출을 막는다.</li>
+<li><strong>리뷰 품질은 스킬·docs로 고정</strong> — lah-review + <code>docs/ai-review/</code></li>
+<li><strong>결과는 JSON</strong> — 댓글·승인은 웹서버가 일관되게 처리</li>
+<li><strong>필수가 아닌 보조</strong> — 자동 승인은 있지만, 사람 리뷰·머지 습관은 그대로</li>
+</ol>
+<p>시스템이 안정화되기 까지 한동안 개선은 없을 것 같다. 최소한 몇주는 사용해봐야 건설적인(?) 피드백이 나올 것 같다.</p>
+<hr>
+<h2 id="마무리">마무리</h2>
+<p>이제는 잘 알려진 리뷰 구조를 우리 환경에 맞게 <strong>웹훅 + Codex CLI</strong>로 구축해봤다.</p>
+<p>비슷한 고민을 하고 있다면, 전체를 한 번에 프레임워크로 가져오기보다 간단히 <strong>웹훅 + Agent CLI</strong>만 먼저 붙여 보는 것도 방법이다. 안정되면, 그때 스킬과 승인 정책을 조금씩 두껍게 만들어도 늦지 않다.</p>
+<p>즉, 사내 시스템도 MVP가 필요하다.</p>
+
+            </div>
+        </article></main>
+</div>
+<footer class="footer">
+    <span class="footer_item"> </span>
+    &nbsp;
+
+    <div class="footer_social-icons">
+<a href="https://gitlab.com/lahions" target="_blank" rel="noopener noreferrer me"
+    title="Gitlab">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+    stroke-linecap="round" stroke-linejoin="round">
+    <path
+        d="M22.65 14.39L12 22.13 1.35 14.39a.84.84 0 0 1-.3-.94l1.22-3.78 2.44-7.51A.42.42 0 0 1 4.82 2a.43.43 0 0 1 .58 0 .42.42 0 0 1 .11.18l2.44 7.49h8.1l2.44-7.51A.42.42 0 0 1 18.6 2a.43.43 0 0 1 .58 0 .42.42 0 0 1 .11.18l2.44 7.51L23 13.45a.84.84 0 0 1-.35.94z">
+    </path>
+</svg>
+</a>
+<a href="https://www.lahion.com" target="_blank" rel="noopener noreferrer me"
+    title="Home">
+    <svg xmlns="http://www.w3.org/2000/svg" width="" height="" viewBox="0 0 24 24" fill="none"
+    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-home">
+    <title>Home</title>
+    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+    <polyline points="9 22 9 12 15 12 15 22"></polyline>
+</svg>
+</a>
+<a href="https://www.instagram.com/lah_company/" target="_blank" rel="noopener noreferrer me"
+    title="Instagram">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+    stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+    <line x1="17.5" y1="6.5" x2="17.5" y2="6.5"></line>
+</svg>
+</a>
+<a href="https://www.youtube.com/@lah6447" target="_blank" rel="noopener noreferrer me"
+    title="Youtube">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+    stroke-linecap="round" stroke-linejoin="round">
+    <path
+        d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z">
+    </path>
+    <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+</svg>
+</a>
+</div>
+    <small class="footer_copyright">
+        © 2026 LAH.
+        Powered by <a href="https://www.lahion.com" target="_blank" rel="noopener">LAH</a>.
+    </small>
+</footer><a href="#" title="Go to top" id="totop">
+    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" stroke="currentColor" viewBox="0 96 960 960">
+    <path d="M283 704.739 234.261 656 480 410.261 725.739 656 677 704.739l-197-197-197 197Z"/>
+</svg>
+
+</a>
+
+
+    
+
+
+
+
+
+
+    
+    <script src="https://lahion.github.io/js/main.min.35f435a5d8eac613c52daa28d8af544a4512337d3e95236e4a4978417b8dcb2f.js" integrity="sha256-NfQ1pdjqxhPFLaoo2K9USkUSM30&#43;lSNuSkl4QXuNyy8="></script>
+
+    
+
+</body>
+</html>

@@ -6,7 +6,21 @@
     <description>Recent content in Home on LAH (기술)블로그</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ko-kr</language>
-    <lastBuildDate>Fri, 10 Apr 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://lahion.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 04 Jun 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://lahion.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Codex를 활용한 사내 AI 코드 리뷰 시스템</title>
+      <link>https://lahion.github.io/posts/alghost/ai-review-system/</link>
+      <pubDate>Thu, 04 Jun 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://lahion.github.io/posts/alghost/ai-review-system/</guid>
+      
+      <description>&lt;h2 id=&#34;개요&#34;&gt;개요&lt;/h2&gt;
+&lt;p&gt;몇 달 전 &lt;a href=&#34;https://news.hada.io&#34;&gt;GeekNews&lt;/a&gt;에 &lt;a href=&#34;https://news.hada.io/topic?id=25570&#34;&gt;Claude Code 창시자 Boris Cherny가 Claude Code를 사용하는 방법&lt;/a&gt;이라는 글이 올라왔습니다. Threads나 X를 통해 많이 공유된 글이었고, 지금은 꽤 널리 알려진 내용이지만, 그중 &lt;strong&gt;코드 리뷰&lt;/strong&gt;에 대한 부분에서 힌트를 얻어 사내에 비슷한 흐름을 직접 만들었습니다.&lt;/p&gt;
+&lt;p&gt;LAH 개발팀은 &lt;strong&gt;GitLab&lt;/strong&gt;을 SaaS로 사용중이라, MR에 봇을 태그하여 리뷰를 요청할 수 있게 구성했습니다.
+팀 규모가 크지 않고, 아직 AI 리뷰가 충분히 검증되지 않았기 때문에 AI 리뷰와 승인을 &lt;strong&gt;필수 룰&lt;/strong&gt;로 두지는 않았고, 팀원의 피어 리뷰를 보조하는 도구로 사용중입니다. 다만 추후 파이프라인 확장이나 자동화를 고려하여, 치명적인 결함이 없으면 봇이 MR을 승인하는 구조까지 갖춰 두었습니다.&lt;/p&gt;</description>
+      
+    </item>
+    
     <item>
       <title>로컬에서 모든 api에서 CORS 에러가 나고 있을 때(Next.js &#43; Django)</title>
       <link>https://lahion.github.io/posts/2026-joy-dev1/</link>
