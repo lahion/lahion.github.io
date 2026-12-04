@@ -11,7 +11,7 @@
     <loc>https://lahion.github.io/posts/</loc>
     <lastmod>2026-06-04T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://lahion.github.io/posts/2026-joy-dev1/</loc>
+    <loc>https://lahion.github.io/posts/joy/2026-joy-dev1/</loc>
     <lastmod>2026-04-10T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://lahion.github.io/posts/2025-shongshong/</loc>
@@ -29,16 +29,16 @@
     <loc>https://lahion.github.io/posts/2025-kuro/</loc>
     <lastmod>2025-12-26T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://lahion.github.io/posts/2025-joy-memoirs/</loc>
+    <loc>https://lahion.github.io/posts/joy/2025-joy-memoirs/</loc>
     <lastmod>2025-12-24T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://lahion.github.io/posts/2025-joy-dev3/</loc>
+    <loc>https://lahion.github.io/posts/joy/2025-joy-dev3/</loc>
     <lastmod>2025-12-22T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://lahion.github.io/posts/2025-joy-dev2/</loc>
+    <loc>https://lahion.github.io/posts/joy/2025-joy-dev2/</loc>
     <lastmod>2025-11-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://lahion.github.io/posts/2025-joy-dev1/</loc>
+    <loc>https://lahion.github.io/posts/joy/2025-joy-dev1/</loc>
     <lastmod>2025-09-15T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://lahion.github.io/posts/alghost/huge-svg-d3/</loc>
@@ -59,7 +59,7 @@
     <loc>https://lahion.github.io/posts/dudu_memoirs/</loc>
     <lastmod>2024-12-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://lahion.github.io/posts/2024-joy-memoirs/</loc>
+    <loc>https://lahion.github.io/posts/joy/2024-joy-memoirs/</loc>
     <lastmod>2024-12-23T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://lahion.github.io/posts/alghost/postgres-centos-issue/</loc>
@@ -74,37 +74,12 @@
     <loc>https://lahion.github.io/posts/welcome-dev/</loc>
     <lastmod>2024-11-22T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://lahion.github.io/posts_refs/</loc>
-    <lastmod>2023-05-02T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://lahion.github.io/posts_refs/table-of-content/</loc>
-    <lastmod>2023-05-02T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://lahion.github.io/posts_refs/math-typesetting/</loc>
-    <lastmod>2023-04-01T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://lahion.github.io/posts_refs/markdown-syntax/</loc>
-    <lastmod>2023-02-11T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://lahion.github.io/posts_refs/rich-content/</loc>
-    <lastmod>2023-02-09T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://lahion.github.io/posts_refs/placeholder-text/</loc>
-    <lastmod>2023-02-07T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://lahion.github.io/tags/emoji/</loc>
-    <lastmod>2023-02-01T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://lahion.github.io/posts_refs/emoji-support/</loc>
-    <lastmod>2023-02-01T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://lahion.github.io/tags/</loc>
-    <lastmod>2023-02-01T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://lahion.github.io/pages/about/</loc>
   </url><url>
     <loc>https://lahion.github.io/categories/</loc>
   </url><url>
     <loc>https://lahion.github.io/pages/</loc>
+  </url><url>
+    <loc>https://lahion.github.io/tags/</loc>
   </url>
 </urlset>
