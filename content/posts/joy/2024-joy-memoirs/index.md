@@ -3,8 +3,6 @@ title: 회고라는 것을 처음 해보는 사람의 2024년 회고
 author: 조이
 date: 2024-12-23
 description: 2024 회고
-aliases:
-  - /posts/2024-joy-memoirs/
 ---
 
 ## 첫 동료 &#x270B;&#x1F3FB;

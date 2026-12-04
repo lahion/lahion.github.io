@@ -3,8 +3,6 @@ title: Goodbye 3년차 조이
 author: 조이
 date: 2025-12-24
 description: 2025 회고
-aliases:
-  - /posts/2025-joy-memoirs/
 ---
 
 ## 올해를 마무리하면서 &#x25B6;&#xFE0F;&#x1F90D;

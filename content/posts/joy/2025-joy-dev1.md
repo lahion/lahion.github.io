@@ -3,8 +3,6 @@ title: react에서 swiper 잘 쓰기
 author: 조이
 date: 2025-09-15
 description: react에서 swiper 잘 쓰기
-aliases:
-  - /posts/2025-joy-dev1/
 ---
 
 react에서 스와이퍼 모달을 쓰면서 겪었던 네비게이션 관련된 반복적인 이슈 발생을 막기위해 기록으로 기억하려고 작성하는 글입니다.<br>
