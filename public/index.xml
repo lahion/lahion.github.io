@@ -6,7 +6,29 @@
     <description>Recent content in Home on LAH (기술)블로그</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ko-kr</language>
-    <lastBuildDate>Thu, 04 Jun 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://lahion.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://lahion.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2026년 두두 회고</title>
+      <link>https://lahion.github.io/posts/2026-dudu-memoir/</link>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://lahion.github.io/posts/2026-dudu-memoir/</guid>
+      
+      <description>&lt;h2 id=&#34;-올해의-나와-우리&#34;&gt;📍 올해의 나와 우리&lt;/h2&gt;
+&lt;h4 id=&#34;1-성취감을-느꼈거나-즐겁게-했던-일은-무엇인가요-그-일이-특히-기억에-남는-이유는-무엇인가요&#34;&gt;1. 성취감을 느꼈거나 즐겁게 했던 일은 무엇인가요? (그 일이 특히 기억에 남는 이유는 무엇인가요?)&lt;/h4&gt;
+&lt;p&gt;뉴필름업 작업은 전체적으로 즐겁게 할 수 있었습니다.
+기본적으로 우리 서비스라는 이유가 크지만, DDD 구조를 배우고 적용해 본 경험도 좋은 경험이었습니다.
+요즘 작업할 때 이 정해진 구조를 생각치않고 진행했다는 걸 깨달았습니다. 이제는 작업할 때 신경써봐야겠습니다.&lt;/p&gt;
+&lt;h4 id=&#34;2-어려웠거나-예상과-달랐던-순간은-언제였나요-그때-어떻게-대처했고-지금-다시-돌아본다면-무엇을-다르게-해보고-싶나요&#34;&gt;2. 어려웠거나 예상과 달랐던 순간은 언제였나요? (그때 어떻게 대처했고, 지금 다시 돌아본다면 무엇을 다르게 해보고 싶나요?)&lt;/h4&gt;
+&lt;p&gt;예상과 달랐던 순간은 뉴필름업 앱에 GA 연결할 때입니다.&lt;br&gt;
+숑숑 노트북에 프로젝트 세팅하고 시뮬레이터 열어서 iOS를, 안드로이드 개발폰 연결해서 AOS를 확인하실 수 있도록 했던 기억이 납니다.
+이때는 코딩이 아닌 &amp;lsquo;생각&amp;rsquo;이 어려웠던 순간이라고 생각합니다.
+작업이 어렵진 않았으나 이를 확인할 수 있는 QA 환경을 세팅할 생각을 못했고, 뒤늦게 숑숑의 노트북에 세팅한 후 확인요청을 드렸습니다.
+수정을 할 때마다 숑숑께 말씀드린 후 노트북에 새로 배포하고 앱을 다시 실행하고 다시 건네드리는 과정을 반복했습니다.&lt;br&gt;
+지금 다시 돌아가본다면 행크옥션처럼 AOS는 내부 테스트앱으로, iOS는 테플을 이용하여 배포 성공 여부만 공유드려서 숑숑이 개발팀에 별다른 요청을 하지 않아도 QA를 하실 수 있도록 할 것 같습니다.&lt;/p&gt;</description>
+      
+    </item>
+    
     <item>
       <title>Codex를 활용한 사내 AI 코드 리뷰 시스템</title>
       <link>https://lahion.github.io/posts/alghost/ai-review-system/</link>
@@ -803,6 +825,86 @@ UI/UX 관점에서만 미숙한 부분을 손 보는 정도지, 기획에 크게
       
       <description>&lt;p&gt;블로그를 오픈했습니다.&lt;br&gt;
 첫 포스트는 아직 준비중이에요. 조금만 기다려주세요!&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title>Table of content</title>
+      <link>https://lahion.github.io/posts_refs/table-of-content/</link>
+      <pubDate>Tue, 02 May 2023 00:00:00 +0000</pubDate>
+      
+      <guid>https://lahion.github.io/posts_refs/table-of-content/</guid>
+      
+      <description>&lt;h2 id=&#34;table-of-content&#34;&gt;Table of content&lt;/h2&gt;
+&lt;p&gt;This theme supports displaying table of content (ToC) in blog posts.&lt;/p&gt;
+&lt;h2 id=&#34;parameters&#34;&gt;Parameters&lt;/h2&gt;
+&lt;p&gt;You can manage a ToC with two parameters:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;global &lt;code&gt;toc&lt;/code&gt; parameter;&lt;/li&gt;
+&lt;li&gt;post &lt;code&gt;toc&lt;/code&gt; parameter.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The post &lt;code&gt;toc&lt;/code&gt; parameter has higher priority than the global &lt;code&gt;toc&lt;/code&gt; parameter.&lt;/p&gt;
+&lt;h2 id=&#34;enable-table-of-content-on-all-posts&#34;&gt;Enable table of content on all posts&lt;/h2&gt;
+&lt;p&gt;To enable ToC on all posts (globally) set parameter &lt;code&gt;toc&lt;/code&gt; to &lt;code&gt;true&lt;/code&gt; in &lt;code&gt;hugo.toml&lt;/code&gt;.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-toml&#34; data-lang=&#34;toml&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;nx&#34;&gt;params&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;]&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;  &lt;span class=&#34;nx&#34;&gt;toc&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;kc&#34;&gt;true&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;To disable ToC globally, simply ignore the &lt;code&gt;toc&lt;/code&gt; parameter or set it to &lt;code&gt;false&lt;/code&gt;.&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title>Math Typesetting - use Mathematical notation in blog posts</title>
+      <link>https://lahion.github.io/posts_refs/math-typesetting/</link>
+      <pubDate>Sat, 01 Apr 2023 00:00:00 +0000</pubDate>
+      
+      <guid>https://lahion.github.io/posts_refs/math-typesetting/</guid>
+      
+      <description>&lt;p&gt;Mathematical notation in a Hugo project can be enabled by using
+&lt;a href=&#34;https://github.com/hugo-sid/hugo-blog-awesome/blob/main/layouts/partials/helpers/katex.html&#34;&gt;third party JavaScript libraries&lt;/a&gt;.&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title>Markdown Syntax Guide</title>
+      <link>https://lahion.github.io/posts_refs/markdown-syntax/</link>
+      <pubDate>Sat, 11 Feb 2023 00:00:00 +0000</pubDate>
+      
+      <guid>https://lahion.github.io/posts_refs/markdown-syntax/</guid>
+      
+      <description>&lt;p&gt;This article offers a sample of basic Markdown syntax that can be used in Hugo content files, also it shows whether basic HTML elements are decorated with CSS in a Hugo theme.&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title>Rich Content</title>
+      <link>https://lahion.github.io/posts_refs/rich-content/</link>
+      <pubDate>Thu, 09 Feb 2023 00:00:00 +0000</pubDate>
+      
+      <guid>https://lahion.github.io/posts_refs/rich-content/</guid>
+      
+      <description>&lt;p&gt;Hugo ships with several &lt;a href=&#34;https://gohugo.io/content-management/shortcodes/#use-hugos-built-in-shortcodes&#34;&gt;Built-in Shortcodes&lt;/a&gt; for rich content, along with a &lt;a href=&#34;https://gohugo.io/about/hugo-and-gdpr/&#34;&gt;Privacy Config&lt;/a&gt; and a set of Simple Shortcodes that enable static and no-JS versions of various social media embeds.&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title>Placeholder Text</title>
+      <link>https://lahion.github.io/posts_refs/placeholder-text/</link>
+      <pubDate>Tue, 07 Feb 2023 00:00:00 +0000</pubDate>
+      
+      <guid>https://lahion.github.io/posts_refs/placeholder-text/</guid>
+      
+      <description>&lt;p&gt;Lorem est tota propiore conpellat pectoribus de pectora summo.&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title>Emoji Support</title>
+      <link>https://lahion.github.io/posts_refs/emoji-support/</link>
+      <pubDate>Wed, 01 Feb 2023 00:00:00 +0000</pubDate>
+      
+      <guid>https://lahion.github.io/posts_refs/emoji-support/</guid>
+      
+      <description>&lt;p&gt;Emoji can be enabled in a Hugo project in a number of ways.&lt;/p&gt;</description>
       
     </item>
     
