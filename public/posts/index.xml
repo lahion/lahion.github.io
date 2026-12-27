@@ -6,7 +6,82 @@
     <description>Recent content in Posts on LAH (기술)블로그</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ko-kr</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://lahion.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://lahion.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>태더의 2026년</title>
+      <link>https://lahion.github.io/posts/alghost/2026-summary/</link>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://lahion.github.io/posts/alghost/2026-summary/</guid>
+      
+      <description>&lt;h2 id=&#34;-올해의-나와-우리&#34;&gt;📍 올해의 나와 우리&lt;/h2&gt;
+&lt;h3 id=&#34;1-성취감을-느꼈거나-즐겁게-했던-일은-무엇인가요-그-일이-특히-기억에-남는-이유는-무엇인가요&#34;&gt;1. 성취감을 느꼈거나 즐겁게 했던 일은 무엇인가요? (그 일이 특히 기억에 남는 이유는 무엇인가요?)&lt;/h3&gt;
+&lt;p&gt;사내 DEVIN을 완성했던 일.&lt;br&gt;
+AI를 활용한, 이러한 시스템을 만든다는 것의 의미가 있었다.&lt;br&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;AI의 예측 불가능한 점을 고려하는 설계&lt;br&gt;&lt;/li&gt;
+&lt;li&gt;시스템의 디버깅 대부분이 블랙박스&lt;br&gt;&lt;/li&gt;
+&lt;li&gt;하지만 맞는 방향이라는 생각&lt;br&gt;
+&lt;br&gt;
+구축하고 나니 성취감이 들었다.&lt;br&gt;
+고생을 해야 기억에 남는 것 같다.&lt;br&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;2-어려웠거나-예상과-달랐던-순간은-언제였나요-그때-어떻게-대처했고-지금-다시-돌아본다면-무엇을-다르게-해보고-싶나요&#34;&gt;2. 어려웠거나 예상과 달랐던 순간은 언제였나요? (그때 어떻게 대처했고, 지금 다시 돌아본다면 무엇을 다르게 해보고 싶나요?)&lt;/h3&gt;
+&lt;p&gt;역시 DEVIN을 개발했을 때이다.&lt;br&gt;
+AI 팀을 구성해서 코워크를 하게 하면, 더 뛰어날 것이라고 생각하고 설계했는데&lt;br&gt;
+전혀 그렇지 않아서, 문제를 찾는 데 꽤 오래 걸렸던 것이 기억난다.&lt;br&gt;
+&lt;br&gt;
+과정을 전부 들여다볼 수가 없으니,&lt;br&gt;
+AI와 계속 원인을 분석하고 해결해갔다.&lt;br&gt;
+그렇지만.. 놀랍게도 AI가 해결하는 방식은 바로 앞 이슈의 해결이 목표이고, 그걸 정말 잘하기 때문에&lt;br&gt;
+근본적으로 해결해 준 것이 하나도 없었다.&lt;br&gt;
+&lt;br&gt;
+결국 내가 고민하고, 고민의 결과를 작은 실험으로 확인하는 과정에서 생각이 바뀌었고, 맞았다.&lt;br&gt;&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title>숑숑의 2026년 회고</title>
+      <link>https://lahion.github.io/posts/-2026-shongshong/</link>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://lahion.github.io/posts/-2026-shongshong/</guid>
+      
+      <description>&lt;h2 id=&#34;-올해의-나와-우리&#34;&gt;📍 올해의 나와 우리&lt;/h2&gt;
+&lt;h3 id=&#34;1-성취감을-느꼈거나-즐겁게-했던-일은-무엇인가요-그-일이-특히-기억에-남는-이유는-무엇인가요&#34;&gt;1. 성취감을 느꼈거나 즐겁게 했던 일은 무엇인가요? (그 일이 특히 기억에 남는 이유는 무엇인가요?)&lt;/h3&gt;
+&lt;p&gt;필름업 리뉴얼 후 유저들이 서비스를 실제로 쓰는 걸 보는 게 가장 즐거웠다.
+그 과정에서 유저들의 활동을 바탕으로 필요한 기능들을 하나씩 디벨롭한 경험이 기억에 남는다.
+예를 들어, 유저들이 서로의 활동을 볼 수 있는 공간이 있으면 좋겠다는 생각에 ‘피드’를 추가했고, 영화를 보지 않는 날에도 매일 가볍게 영화 관련 활동을 이어갈 수 있도록 ‘오늘의 필름’을 기획했다.&lt;br&gt;&lt;br&gt;
+이미 시장에 비슷한 성격의 서비스가 있었고, 이번 리뉴얼이 필름업의 확장이긴 하지만 기존과는 꽤 결이 다른 요소들이 많이 들어가는 작업이었다.
+‘유저들이 많이 쓸까?’, ‘실질적인 가치를 줄 수 있을까?’ 하는 걱정 반, 그리고 애착과 고민이 많이 담긴 서비스인 만큼 잘됐으면 하는 기대 반으로 시작했기에 실제 반응이 더 크게 다가왔다.
+무엇보다 꾸준히 유입되고 머무는 유저들이 생기면서, 막연한 상상이나 예상이 아니라 실제 데이터와 유저 여정이라는 실체를 기반으로 기획할 수 있어 즐겁기도 했고 성취감도 있었다.&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title>허시의 2026년 회고</title>
+      <link>https://lahion.github.io/posts/2026-hershey/</link>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://lahion.github.io/posts/2026-hershey/</guid>
+      
+      <description>&lt;h2 id=&#34;-올해의-나와-우리&#34;&gt;📍 올해의 나와 우리&lt;/h2&gt;
+&lt;h3 id=&#34;1-성취감을-느꼈거나-즐겁게-했던-일은-무엇인가요-그-일이-특히-기억에-남는-이유는-무엇인가요&#34;&gt;1. 성취감을 느꼈거나 즐겁게 했던 일은 무엇인가요? (그 일이 특히 기억에 남는 이유는 무엇인가요?)&lt;/h3&gt;
+&lt;p&gt;필름업 1차 리뉴얼.&lt;br&gt;
+독립영화만 다루다가 모든 영화를 다루기로 결정했기 때문에.&lt;br&gt;
+그때는 정체성이 희미해지는 선택을 했다고 생각했고 걱정이 많았다.&lt;br&gt;
+막상 오픈하고 나니 정체성은 그런식으로 희미해지는 건 아니라는 걸 배웠다.&lt;br&gt;
+필름업이 더 필름업 다워졌다.&lt;br&gt;&lt;/p&gt;
+&lt;h3 id=&#34;2-어려웠거나-예상과-달랐던-순간은-언제였나요-그때-어떻게-대처했고-지금-다시-돌아본다면-무엇을-다르게-해보고-싶나요&#34;&gt;2. 어려웠거나 예상과 달랐던 순간은 언제였나요? (그때 어떻게 대처했고, 지금 다시 돌아본다면 무엇을 다르게 해보고 싶나요?)&lt;/h3&gt;
+&lt;p&gt;영화에 리뷰가 많이 달리지 않았다.&lt;br&gt;
+예상했던 것보다 훨씬 더 적었다.&lt;br&gt;
+덜 알려져서라고 판단했고 광고를 돌리기 시작했다.&lt;br&gt;
+다르게 해보고 싶은 건 없다.&lt;br&gt;
+다만 앞으로는 인스타그램을 통해 소통하는 콘텐츠를 좀 잘해보고 싶다.&lt;br&gt;
+아직 구체적인 방법은 찾아가는 중이다.&lt;br&gt;&lt;/p&gt;</description>
+      
+    </item>
+    
     <item>
       <title>2026년 두두 회고</title>
       <link>https://lahion.github.io/posts/2026-dudu-memoir/</link>
