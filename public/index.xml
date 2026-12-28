@@ -6,7 +6,30 @@
     <description>Recent content in Home on LAH (기술)블로그</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ko-kr</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://lahion.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://lahion.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>조이의 2026 회고</title>
+      <link>https://lahion.github.io/posts/joy/2026-joy-memoirs/</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://lahion.github.io/posts/joy/2026-joy-memoirs/</guid>
+      
+      <description>&lt;h1 id=&#34;2026년-회고-질문&#34;&gt;2026년 회고 질문&lt;/h1&gt;
+&lt;h2 id=&#34;-올해의-나와-우리&#34;&gt;📍 올해의 나와 우리&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;성취감을 느꼈거나 즐겁게 했던 일은 무엇인가요?&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;올해 업무 범위를 인프라와 운영 영역까지 넓혀간 것이 가장 기억에 남아요.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;이전에는 57, 58 서버에 접근할 일이 스테이징 배포 외에는 많지 않았는데, 올해는 백엔드 작업까지 맡게 되면서 크론탭을 등록하고 배포하는 일도 자연스러워졌어요. 태더가 내주신 개발팀 과제인 용량 모니터링 도구를 만들면서 두두와 짝코딩을 하고, 작성한 코드를 하나씩 뜯어보며 공부했던 과정도 즐거웠습니다.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;처음에는 낯설었던 GCP Cloud Run도 이제는 문제가 생기면 직접 접속해 사용량과 로그를 확인하며 원인을 파악하는 습관이 생겼어요. 익숙하지 않았던 영역을 조금씩 제 업무 범위 안으로 가져왔다는 점에서 뿌듯합니다.&lt;/p&gt;</description>
+      
+    </item>
+    
     <item>
       <title>태더의 2026년</title>
       <link>https://lahion.github.io/posts/alghost/2026-summary/</link>
